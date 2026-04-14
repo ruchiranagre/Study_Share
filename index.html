@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StudyShare </title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<img src="https://img.icons8.com/color/48/book.png">
+<h2>StudyShare</h2>
+</div>
+<nav>
+<a href="home.html" target="_blank">🏠 Home</a>
+<a href="upload.html" target="_blank">📤 Upload</a>
+<a href="explore.html" target="_blank">🔍 Explore</a>
+</nav>
+</header>
+
+<div class="hero">
+  <h1>Share & Explore Notes</h1>
+  <p>Upload, Discover & Learn Anytime</p>
+</div>
+
+<div class="image-section">
+  <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0">
+  <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f">
+  <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+</div>
+
+<div class="container">
+
+<div class="sidebar">
+<h3>Categories</h3>
+<button onclick="filterCategory('All')">All</button>
+<button onclick="filterCategory('Web Development')">Web Development</button>
+<button onclick="filterCategory('Computer Network')">Computer Network</button>
+<button onclick="filterCategory('Cellular Network')">Cellular Network</button>
+<button onclick="filterCategory('VLSI')">VLSI</button>
+<button onclick="filterCategory('STPW')">STPW</button>
+<button onclick="filterCategory('OOPs')">OOPs</button>
+</div>
+
+<div class="main">
+
+<input type="text" id="search" class="search" placeholder="🔍 Search notes...">
+
+<div class="upload-box">
+<h3>Upload Notes</h3>
+<input type="text" id="title" placeholder="Subject name">
+<input type="file" id="file" accept="application/pdf">
+<select id="category">
+<option>None</option>
+<option>Web Development</option>
+<option>Computer Network</option>
+<option>Cellular Network</option>
+<option>VLSI</option>
+<option>STPW</option>
+<option>OOPs</option>
+</select>
+<button class="btn" onclick="uploadNote()">Upload</button>
+</div>
+
+<div class="notes" id="notesContainer"></div>
+
+</div>
+</div>
+
+<div class="modal" id="pdfModal">
+<span class="close" onclick="closeModal()">&times;</span>
+<div class="modal-content">
+<iframe id="pdfViewer"></iframe>
+</div>
+</div>
+
+<footer>
+<p>© 2026 StudyShare</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
